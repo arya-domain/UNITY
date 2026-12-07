@@ -19,8 +19,16 @@ Koushik Biswas<sup>2</sup>
 &nbsp;·&nbsp;
 Moloud Abdar<sup>3</sup>
 &nbsp;·&nbsp;
-<a href="https://sites.google.com/view/vinaycse/home">Vinay Kumar Verma</a><sup>4,*</sup>
+<a href="https://sites.google.com/view/vinaycse/home">Vinay Kumar Verma</a><sup>1,*</sup>
 </strong>
+</p>
+<p>
+<sup>1</sup>IIT Kanpur, India
+&nbsp;·&nbsp;
+<sup>2</sup>IIIT Delhi, India
+&nbsp;·&nbsp;
+<sup>3</sup>The University of Queensland, Australia
+&nbsp;&nbsp;
 </p>
 
 <p>
