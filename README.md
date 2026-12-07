@@ -714,11 +714,11 @@ The table below reports quantitative comparisons on SD 1.5 across four spatial c
 If you find UNITY useful in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{unity2026eccv,
-  title     = {UNITY: Attention Flow Networks for Adaptive Conditioning in Diffusion},
-  author    = {Das, Aryan and Biswas, Koushik and Abdar, Moloud and Verma, Vinay Kumar},
-  booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
-  year      = {2026},
+@article{das2026unity,
+  title={UNITY: Attention Flow Networks for Adaptive Conditioning in Diffusion},
+  author={Das, Aryan and Biswas, Koushik and Abdar, Moloud and Verma, Vinay Kumar},
+  journal={arXiv preprint arXiv:2606.20971},
+  year={2026}
 }
 ```
 
